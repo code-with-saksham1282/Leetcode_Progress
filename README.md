@@ -25,10 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -46,4 +48,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
