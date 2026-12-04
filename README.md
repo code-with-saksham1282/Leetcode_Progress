@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [3884-first-matching-character-from-both-ends](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
