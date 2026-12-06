@@ -23,12 +23,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [2097-valid-arrangement-of-pairs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2097-valid-arrangement-of-pairs) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Depth-First Search
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -74,4 +77,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
