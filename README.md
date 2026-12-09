@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
+| [0205-isomorphic-strings](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0205-isomorphic-strings) |
 ## Math
 |  |
 | ------- |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0014-longest-common-prefix) |
+| [0205-isomorphic-strings](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0344-reverse-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
