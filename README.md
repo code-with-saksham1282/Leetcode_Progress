@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2256-minimum-average-difference) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -113,8 +115,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0014-longest-common-prefix) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
