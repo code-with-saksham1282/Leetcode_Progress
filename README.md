@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
+| [3110-score-of-a-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3110-score-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3983-subsequence-after-one-replacement) |
