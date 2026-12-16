@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0344-reverse-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1816-truncate-sentence](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1816-truncate-sentence](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1816-truncate-sentence) |
 | [2097-valid-arrangement-of-pairs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2256-minimum-average-difference) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
