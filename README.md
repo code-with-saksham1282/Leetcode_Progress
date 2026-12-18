@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0014-longest-common-prefix) |
 | [0204-count-primes](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
@@ -131,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
@@ -152,4 +156,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0204-count-primes) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
