@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3110-score-of-a-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3110-score-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3983-subsequence-after-one-replacement) |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
@@ -142,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
