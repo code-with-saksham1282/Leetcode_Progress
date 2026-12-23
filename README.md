@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
+| [2262-total-appeal-of-a-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2262-total-appeal-of-a-string) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3110-score-of-a-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3110-score-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2262-total-appeal-of-a-string) |
 ## Greedy
 |  |
 | ------- |
