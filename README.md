@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
@@ -180,4 +181,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/2104-sum-of-subarray-ranges) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
