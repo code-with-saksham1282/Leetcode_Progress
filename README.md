@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0319-bulb-switcher) |
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
@@ -192,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0002-add-two-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
