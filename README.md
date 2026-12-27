@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0319-bulb-switcher) |
 | [1903-largest-odd-number-in-string](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1903-largest-odd-number-in-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/3894-traffic-signal-color) |
 ## Eulerian Circuit
 |  |
 | ------- |
