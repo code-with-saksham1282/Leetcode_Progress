@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0035-search-insert-position) |
 | [0204-count-primes](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
 | [1267-count-servers-that-communicate](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/1267-count-servers-that-communicate) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/code-with-saksham1282/Leetcode_Progress/tree/master/0278-first-bad-version) |
 ## Bit Manipulation
